@@ -29,7 +29,7 @@ There are good examples of both in the python community and there are
 good reasons for those frameworks to exists as well, such as enterprise and up or 
 fine grained tayloring at the bottom.
 
-**But PythonOnWheels main objective is making you focus on your webapp
+**PythonOnWheels' main objective is making you focus on your webapp
 and not on the Framework**. Is therefore (hopefully)
 	* working just as you nexpexct it
 	* using the proven rails principles
