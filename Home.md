@@ -3,9 +3,9 @@
 the plain,simple and easy to use web generator framework for python.
 
 ### Based on reliable python 'standards' and frameworks
-
+        * Webob         Request / Rsponse handling
 	* SQLAlchemy 	ORM / DB Access
-	* Beaker		Session Management
+	* Beaker	Session Management
 	* Mako		Template engine for Views
 	* WSGI		Web Service
 	* JQuery	Javascript 
@@ -17,7 +17,7 @@ the plain,simple and easy to use web generator framework for python.
 	* Uses the well proven Ruby On Rails principles
 	* Scaffolding
 	* JQuery integration
-	* Responsible Layout
+	* Responsive Layout
 	* Lightweight
 	* Nose Tests
 	
