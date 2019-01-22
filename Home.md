@@ -1,1 +1,1 @@
-See [PythonOnWheels.or](https://www.pythononwheels.org)
+See [PythonOnWheels.org](https://www.pythononwheels.org)
